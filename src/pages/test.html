@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Test</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script src="https://unpkg.com/mathlive"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="row" style="justify-content:space-between; align-items:center;">
+        <div>
+          <div class="badge" id="who"></div>
+          <div class="small">Klub: <a class="link" href="https://t.me/msmaths_club" target="_blank" rel="noreferrer">t.me/msmaths_club</a></div>
+        </div>
+        <div class="badge" id="progress">0/0</div>
+      </div>
+
+      <div class="hr"></div>
+
+      <img id="qimg" class="qimg" alt="Savol rasmi" />
+
+      <div id="mcqBlock" style="display:none;">
+        <div class="choice" id="choices"></div>
+      </div>
+
+      <div id="mathBlock" style="display:none;">
+        <div class="mathbox">
+          <div>
+            <div class="small">a) javob</div>
+            <math-field id="mathA" virtual-keyboard-mode="onfocus"></math-field>
+          </div>
+          <div>
+            <div class="small">b) javob</div>
+            <math-field id="mathB" virtual-keyboard-mode="onfocus"></math-field>
+          </div>
+          <div class="small">Math keyboard: √, a/b, daraja va boshqalar field bosilganda chiqadi.</div>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+
+      <div class="row" style="justify-content:space-between;">
+        <button id="prevBtn" class="btn secondary">Oldingi</button>
+        <div class="row">
+          <button id="nextBtn" class="btn secondary">Keyingi</button>
+          <button id="finishBtn" class="btn">Yakunlash</button>
+        </div>
+      </div>
+
+      <p class="small" id="hint"></p>
+    </div>
+
+    <div class="footer small">
+      <a class="link" href="https://t.me/Behruzbek_Muhammadjonov" target="_blank" rel="noreferrer">
+        developer: Behruzbek Muhammadjonov
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="/src/test.js"></script>
+</body>
+</html>

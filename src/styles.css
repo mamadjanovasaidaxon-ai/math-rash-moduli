@@ -1,0 +1,22 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #f7f7f7; color: #111; }
+.container { max-width: 980px; margin: 0 auto; padding: 20px; }
+.card { background: #fff; border-radius: 14px; padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  border: 0; border-radius: 10px; padding: 10px 14px; cursor: pointer;
+  background: #111; color: #fff; font-weight: 600;
+}
+.btn.secondary { background: #eaeaea; color: #111; }
+.input { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid #ddd; }
+.small { font-size: 12px; color: #666; }
+.link { color: #0b57d0; text-decoration: none; font-weight: 600; }
+.footer { margin-top: 20px; text-align: center; }
+.hr { height: 1px; background: #eee; margin: 14px 0; }
+img.qimg { width: 100%; border-radius: 12px; border: 1px solid #eee; }
+.choice { display: inline-flex; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+.choice label { display: inline-flex; align-items: center; gap: 6px; padding: 8px 10px; border: 1px solid #ddd; border-radius: 10px; cursor: pointer; background: #fafafa; }
+.badge { display: inline-block; padding: 6px 10px; border-radius: 999px; background: #f0f0f0; font-weight: 700; }
+.kv { display: grid; grid-template-columns: 180px 1fr; gap: 8px; }
+.mathbox { display: grid; gap: 10px; margin-top: 10px; }
+math-field { width: 100%; min-height: 44px; padding: 6px 8px; border-radius: 10px; border: 1px solid #ddd; }
